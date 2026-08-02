@@ -3,8 +3,36 @@
 **Ô-HAT：六維拓撲雜訊框架 — 數學定義**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21760992.svg)](https://doi.org/10.5281/zenodo.21760992)
+[![PyPI](https://img.shields.io/pypi/v/ohat-framework.svg)](https://pypi.org/project/ohat-framework/)
 
 A rigorous mathematical definition of the Ô-HAT noise-topology framework: 6 formal dimensions, first-principles axioms, cross-domain empirical validation, and a candidate 7th dimension (D_fold).
+
+---
+
+## Python Package / Python 套件
+
+The framework ships as a PyPI package — **`ohat-framework`** (v1.2.0):
+
+```bash
+pip install ohat-framework
+```
+
+```python
+import numpy as np
+from ohat import OHATEngine
+
+z1 = np.random.default_rng(0).normal(size=(20, 20))
+z2 = np.random.default_rng(0).normal(size=(20, 20))
+core = np.zeros((20, 20), bool); core[7:13, 7:13] = True
+shell = ~core
+
+vec = OHATEngine().compute(z1, z2, core_mask=core, shell_mask=shell)
+print(vec)  # {'dH_curl', 'theta_1', 'chi_eff', 'H', 'delta_H', 'O', 'D1'}
+```
+
+Full source in [`python-package/`](python-package/) — 6D operators (`dH_curl`,
+`θ₁`, `χ_eff`, `H`, `Ô`, `D₁`), candidate `D_fold`, and 16 passing tests.
+
 
 ---
 
