@@ -2,6 +2,8 @@
 
 **Ô-HAT：六維拓撲雜訊框架 — 數學定義**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21760992.svg)](https://doi.org/10.5281/zenodo.21760992)
+
 A rigorous mathematical definition of the Ô-HAT noise-topology framework: 6 formal dimensions, first-principles axioms, cross-domain empirical validation, and a candidate 7th dimension (D_fold).
 
 ---
