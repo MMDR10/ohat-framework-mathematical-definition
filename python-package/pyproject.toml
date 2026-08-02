@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ohat-framework"
+version = "1.2.0"
+description = "Ô-HAT: 6-Dimensional Topological Noise Framework — phase-space operators (dH_curl, θ₁, χ_eff, H, Ô, D₁) + candidate D_fold"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "CC-BY-4.0" }
+authors = [
+    { name = "tygtDc, Deep Research", email = "nnrpmrmm@gmail.com" },
+]
+keywords = [
+    "topological-noise", "phase-space", "fractal-dimension", "box-counting",
+    "kakeya", "geodesy", "gps", "plate-tectonics", "orthogonality",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.20",
+]
+
+[project.urls]
+Homepage = "https://github.com/MMDR10/ohat-framework-mathematical-definition"
+Documentation = "https://github.com/MMDR10/ohat-framework-mathematical-definition"
+
+[tool.setuptools]
+packages = ["ohat"]
