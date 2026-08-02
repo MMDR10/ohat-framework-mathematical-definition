@@ -1,0 +1,11 @@
+{
+  "n_segments": 18,
+  "chi_eff_o_amp": {
+    "spearman": -0.23839009287925697,
+    "spearman_p": 0.340779724454077,
+    "pearson": -0.17487405359261413,
+    "dcor": 0.28960699732987844
+  },
+  "note": "χ_eff = |div/curl| proxy per §3 維度 3 板塊域落地定義；3° window 與 phase8b 一致",
+  "date": "2026-08-02"
+}
