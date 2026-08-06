@@ -1,11 +1,11 @@
-# Ô-HAT: 6D Topological Noise Framework — Mathematical Definition
+# Ô-HAT: 7D Phase Space Framework — Mathematical Definition
 
-**Ô-HAT：六維拓撲雜訊框架 — 數學定義**
+**Ô-HAT：七維相空間框架 — 數學定義**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21760992.svg)](https://doi.org/10.5281/zenodo.21760992)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21824283.svg)](https://doi.org/10.5281/zenodo.21824283)
 [![PyPI](https://img.shields.io/pypi/v/ohat-framework.svg)](https://pypi.org/project/ohat-framework/)
 
-A rigorous mathematical definition of the Ô-HAT noise-topology framework: 6 formal dimensions, first-principles axioms, cross-domain empirical validation, and a candidate 7th dimension (D_fold).
+A rigorous mathematical definition of the Ô-HAT framework: 7 formal dimensions, first-principles axioms, cross-domain empirical validation. D_fold is now a formal 7th dimension (plate + ENSO two-domain verified).
 
 ---
 
